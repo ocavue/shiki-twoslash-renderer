@@ -6,3 +6,7 @@ ignoreWorkspaceRootCheck: true
 
 minimumReleaseAgeExclude:
   - '@ocavue/eslint-config@4.7.2'
+  - '@aria-ui/core@0.3.0'
+  - '@aria-ui/elements@0.3.0'
+  - '@aria-ui/utils@0.2.0'
+  - server-dom-shim@1.1.1
