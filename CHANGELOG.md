@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.6](https://github.com/ocavue/shiki-twoslash-renderer/compare/v0.3.5...v0.3.6) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update aria-ui to 0.3.0 ([#54](https://github.com/ocavue/shiki-twoslash-renderer/issues/54)) ([22480af](https://github.com/ocavue/shiki-twoslash-renderer/commit/22480af780eb022cfe0ef081a24a807786e275a9))
+
 ## [0.3.5](https://github.com/ocavue/shiki-twoslash-renderer/compare/v0.3.4...v0.3.5) (2026-05-25)
 
 
