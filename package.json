@@ -61,7 +61,7 @@
     "@tsdown/css": "^0.23.12",
     "@types/node": "^22.19.13",
     "astro": "^7.5.3",
-    "astro-theme-toggle": "^0.8.2",
+    "astro-theme-toggle": "^0.9.3",
     "diffable-html-snapshot": "^0.3.0",
     "eslint": "^10.17.0",
     "prettier": "^3.10.3",
