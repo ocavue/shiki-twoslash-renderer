@@ -52,8 +52,8 @@ importers:
         specifier: ^7.5.3
         version: 7.5.3(@types/node@22.19.13)(@typescript-eslint/types@8.77.0)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)
       astro-theme-toggle:
-        specifier: ^0.8.2
-        version: 0.8.2
+        specifier: ^0.9.3
+        version: 0.9.3(astro@7.5.3(@types/node@22.19.13)(@typescript-eslint/types@8.77.0)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
       diffable-html-snapshot:
         specifier: ^0.3.0
         version: 0.3.0
@@ -1602,8 +1602,10 @@ packages:
     resolution: {integrity: sha512-LElXdjswlqjWrPpJFg1Fx4wpkOCxj1TDHlSV4PlaRxHGWko024xICaa97ZkMfs6DRKlCguiAI+rbXv5GWwXIkg==}
     hasBin: true
 
-  astro-theme-toggle@0.8.2:
-    resolution: {integrity: sha512-x6DKMc4V5q47s5Wc3tvC11Yhd9VFVA8XQflD23GX+BpdEIv2wLN0592wIllrCtrMgiv6TgdiVSruhx18qg2Qtw==}
+  astro-theme-toggle@0.9.3:
+    resolution: {integrity: sha512-PkjTyFGHHpnWE78qNWLaj3C1qcez06MMoofc48xN2cK+hsYl4ePGVjEEolFbqNS3HUn9CLufVOEVsdv6iQMbpw==}
+    peerDependencies:
+      astro: '>=4.0.0'
 
   astro@7.5.3:
     resolution: {integrity: sha512-R1V4+xE3ktJz8q1Tq8237oboYMC28Fh38t0pUx/A7NycT7e+GiAqh77aKHD2NzmG89UqgXYXbAz/cN0JSsraaA==}
@@ -3266,6 +3268,32 @@ packages:
   to-valid-identifier@1.0.0:
     resolution: {integrity: sha512-41wJyvKep3yT2tyPqX/4blcfybknGB4D+oETKLs7Q76UiPqRpUJK3hr1nxelyYO0PHKVzJwlu0aCeEAsGI6rpw==}
     engines: {node: '>=20'}
+
+  transition-theme@0.10.0:
+    resolution: {integrity: sha512-mVW+iXEm1rP3c7qNA7hMQaanILgcq4OPQ3DBvNhc/7m+AKTgnXNdNCA335pE+f4s4Wwp+6uzO68mtjFDW9jIgg==}
+    peerDependencies:
+      '@solidjs/web': ^2.0.0
+      astro: '>=4.0.0'
+      preact: '>=10.0.0'
+      react: '>=18.0.0'
+      solid-js: ^2.0.0
+      svelte: ^5.7.0
+      vue: '>=3.5.0'
+    peerDependenciesMeta:
+      '@solidjs/web':
+        optional: true
+      astro:
+        optional: true
+      preact:
+        optional: true
+      react:
+        optional: true
+      solid-js:
+        optional: true
+      svelte:
+        optional: true
+      vue:
+        optional: true
 
   trim-lines@3.0.1:
     resolution: {integrity: sha512-kRj8B+YHZCc9kQYdWfJB2/oUl9rA99qbowYYBtr4ui4mZyAQ2JpvVBd/6U2YloATfqBhBTSMhTpgBHtU0Mf3Rg==}
@@ -5174,7 +5202,17 @@ snapshots:
 
   astring@1.9.0: {}
 
-  astro-theme-toggle@0.8.2: {}
+  astro-theme-toggle@0.9.3(astro@7.5.3(@types/node@22.19.13)(@typescript-eslint/types@8.77.0)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)):
+    dependencies:
+      astro: 7.5.3(@types/node@22.19.13)(@typescript-eslint/types@8.77.0)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)
+      transition-theme: 0.10.0(astro@7.5.3(@types/node@22.19.13)(@typescript-eslint/types@8.77.0)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
+    transitivePeerDependencies:
+      - '@solidjs/web'
+      - preact
+      - react
+      - solid-js
+      - svelte
+      - vue
 
   astro@7.5.3(@types/node@22.19.13)(@typescript-eslint/types@8.77.0)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
@@ -7432,6 +7470,10 @@ snapshots:
     dependencies:
       '@sindresorhus/base62': 1.0.0
       reserved-identifiers: 1.2.0
+
+  transition-theme@0.10.0(astro@7.5.3(@types/node@22.19.13)(@typescript-eslint/types@8.77.0)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)):
+    optionalDependencies:
+      astro: 7.5.3(@types/node@22.19.13)(@typescript-eslint/types@8.77.0)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)
 
   trim-lines@3.0.1: {}
 
